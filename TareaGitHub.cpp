@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Hola mundo" << std::endl;
+    std::cout << "Hola a todos este es mi primer comentario" << std::endl;
     return 0;
 }
